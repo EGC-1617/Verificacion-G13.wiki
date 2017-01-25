@@ -1,5 +1,7 @@
-Comentarios para mejorar los trabajos 16-17
-[editar] Sobre la memoria
+CORREGIR
+
+
+Sobre la memoria
 
 Para los grupos que hayan presentado el trabajo en formato documento aunque hay cosas que también pueden ser útiles para otros formatos.
 En la portada poner nombres y apellidos de cada componente, grupo al que pertenecen (1 o 2, mañana o tarde), curso académico, nombre del proyecto (deliberaciones, almacenamiento,...) e ID de Opera.
@@ -29,7 +31,7 @@ En general no se han descrito pautas básicas de entrega del proyecto. En pocos 
 Los despliegues, en algunos casos, son manuales. Debe intentarse un nivel de automatización de los despliegues mayor.
 En cuánto a los detalles de descripción del sistema se echa en falta que no haya en todas las memorias (o al menos en las directamente implicadas por esa decisión) una decisión del modelo de voto usado e información del formato utilizado en el voto.
 
-[editar] Sobre el diario
+Sobre el diario
 
 En el diario sería mucho mejor, además de decir cuándo se han tomado las decisiones, añadir qué tiempos y tareas se decidieron y qué imputación en horas real se ha hecho. También, en caso se haber diferencias significativas, se debe hacer un agregado por miembros del grupo y el total de horas imputadas. De no haber diferencias explícitas se considerará que todos los miembros del proyecto han aportado por igual a menos que se detecte, por ejemplo, baja actividad en el repositorio de código, de incidencias u otro elemento del proyecto. Si se quieren hacer diferencias, sería conveniente hacer algo parecido a lo hecho por otros grupos, en el que se desglosa de mutuo acuerdo el grado de implicación en el proyectoen una escala de 1 a 5. Si esto no está puesto explícitamente, se considerará que todos han trabajado de manera similar.
 Si es posible incluir una foto de cada miembro del grupo al lado de su nombre. También tener dicha foto actualizada en Opera.
